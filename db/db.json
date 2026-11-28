@@ -1,0 +1,420 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "email": "john@gmail.com",
+      "matriculationNumber": "CEE123456",
+      "department": "Computer Science",
+      "level": "300L",
+      "faculty": "Faculty of Computing and Informatics",
+      "gender": "Male",
+      "dateOfBirth": "2003-01-01",
+      "phoneNumber": "08012345678",
+      "address": "123 University Road, Lagos",
+      "profilePicture": "https://example.com/john.jpg",
+      "faceData": "base64_encoded_face_data",
+      "attendanceScore": 5
+    },
+    {
+      "id": "2",
+      "name": "Venita Ude",
+      "email": "jane.smith@gmail.com",
+      "matriculationNumber": "GOUP23966",
+      "department": "COMPUTER SCIENCE",
+      "level": "MSc",
+      "faculty": "Faculty of Computing and Informatics",
+      "gender": "Female",
+      "dateOfBirth": "2002-05-15",
+      "phoneNumber": "08012345679",
+      "address": "456 Tech Lane, Abuja",
+      "profilePicture": "https://example.com/jane.jpg",
+      "faceData": "base64_encoded_face_data",
+      "attendanceScore": 10
+    },
+    {
+      "id": "3",
+      "name": "Christian Chukwu Ronaldo",
+      "email": "m.brown@yahoo.com",
+      "matriculationNumber": "CEE100201",
+      "department": "Mechanical Engineering",
+      "level": "200L",
+      "faculty": "Faculty of Engineering",
+      "gender": "Male",
+      "dateOfBirth": "2004-11-20",
+      "phoneNumber": "09023456789",
+      "address": "789 Mechanic Way, Port Harcourt",
+      "profilePicture": "https://example.com/michael.jpg",
+      "faceData": "base64_encoded_face_data",
+      "attendanceScore": 8
+    },
+  
+  
+  
+   
+  
+    {
+      "id": "4",
+      "name": "Lionel Livinus Messi",
+      "email": "b.moore@gmail.com",
+      "matriculationNumber": "CEE123457",
+      "department": "Cybersecurity",
+      "level": "100L",
+      "faculty": "Faculty of Computing and Informatics",
+      "gender": "Male",
+      "dateOfBirth": "2005-10-12",
+      "phoneNumber": "07088990011",
+      "address": "77 Security Way, Jos",
+      "profilePicture": "https://example.com/brian.jpg",
+      "faceData": "base64_encoded_face_data",
+      "attendanceScore": 1
+    }
+  ],
+  "sessions": [
+    {
+      "id": "sess_1771022784544",
+      "courseName": "Robotics & Graphics",
+      "courseCode": "CEE403",
+      "date": "2026-02-13",
+      "startTime": "23:47",
+      "expectedStudents": 10,
+      "attendanceDuration": 60,
+      "timeStart": "23:47",
+      "timeEnd": "00:47",
+      "sessionCode": "68734427",
+      "duration": 1,
+      "totalStudents": 10,
+      "presentStudents": 0,
+      "lateStudents": 0,
+      "absentStudents": 10,
+      "status": "ended",
+      "students": [],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "sess_1771023533382",
+      "courseName": "Engineering Mathematics",
+      "courseCode": "GST 401",
+      "date": "2026-02-13",
+      "startTime": "23:59",
+      "expectedStudents": 10,
+      "attendanceDuration": 60,
+      "timeStart": "23:59",
+      "timeEnd": "00:59",
+      "sessionCode": "98671012",
+      "duration": 1,
+      "totalStudents": 10,
+      "presentStudents": 2,
+      "lateStudents": 0,
+      "absentStudents": 8,
+      "status": "ended",
+      "students": [
+        {
+          "id": "1",
+          "name": "John Doe",
+          "matricNumber": "CEE123456",
+          "timeJoined": "00:07",
+          "status": "present"
+        },
+        {
+          "id": "3",
+          "name": "Michael Brown",
+          "matricNumber": "CEE100201",
+          "timeJoined": "00:16",
+          "status": "present"
+        }
+      ],
+      "latitude": 6.463145,
+      "longitude": 7.529415
+    },
+    {
+      "id": "sess_1771176830287",
+      "courseName": "Engineering Mathematics",
+      "courseCode": "CEE 402",
+      "date": "2026-02-15",
+      "startTime": "18:34",
+      "expectedStudents": 10,
+      "attendanceDuration": 60,
+      "timeStart": "18:34",
+      "timeEnd": "19:34",
+      "sessionCode": "96383721",
+      "duration": 1,
+      "totalStudents": 10,
+      "presentStudents": 1,
+      "lateStudents": 0,
+      "absentStudents": 9,
+      "status": "ended",
+      "students": [
+        {
+          "id": "1",
+          "name": "John Doe",
+          "matricNumber": "CEE123456",
+          "timeJoined": "22:36",
+          "status": "present"
+        }
+      ],
+      "latitude": 6.4646515,
+      "longitude": 7.5310955
+    },
+    {
+      "id": "sess_1771191716830",
+      "courseName": "Robotics & Graphics",
+      "courseCode": "GST 401",
+      "date": "2026-02-15",
+      "startTime": "22:42",
+      "expectedStudents": 10,
+      "attendanceDuration": 60,
+      "timeStart": "22:42",
+      "timeEnd": "23:42",
+      "sessionCode": "38812684",
+      "duration": 1,
+      "totalStudents": 10,
+      "presentStudents": 1,
+      "lateStudents": 0,
+      "absentStudents": 9,
+      "status": "ended",
+      "students": [
+        {
+          "id": "1",
+          "name": "John Doe",
+          "matricNumber": "CEE123456",
+          "timeJoined": "22:42",
+          "status": "present"
+        }
+      ],
+      "latitude": 6.4646515,
+      "longitude": 7.5310955
+    },
+    {
+      "id": "sess_1771192200709",
+      "courseName": "Robotics & Graphics",
+      "courseCode": "CEE 402",
+      "date": "2026-02-15",
+      "startTime": "22:41",
+      "expectedStudents": 50,
+      "attendanceDuration": 60,
+      "timeStart": "22:41",
+      "timeEnd": "23:41",
+      "sessionCode": "21411627",
+      "duration": 1,
+      "totalStudents": 50,
+      "presentStudents": 1,
+      "lateStudents": 0,
+      "absentStudents": 49,
+      "status": "ended",
+      "students": [
+        {
+          "id": "1",
+          "name": "John Doe",
+          "matricNumber": "CEE123456",
+          "timeJoined": "23:06",
+          "status": "present"
+        }
+      ],
+      "latitude": 6.4646515,
+      "longitude": 7.5310955
+    },
+    {
+      "id": "sess_1771429217420",
+      "courseName": "Engineering and Society",
+      "courseCode": "CEE403",
+      "date": "2026-02-18",
+      "startTime": "16:41",
+      "expectedStudents": 10,
+      "attendanceDuration": 60,
+      "timeStart": "16:41",
+      "timeEnd": "17:41",
+      "sessionCode": "31012258",
+      "duration": 1,
+      "totalStudents": 10,
+      "presentStudents": 1,
+      "lateStudents": 0,
+      "absentStudents": 9,
+      "status": "ended",
+      "students": [
+        {
+          "id": "1",
+          "name": "John Doe",
+          "matricNumber": "CEE123456",
+          "timeJoined": "16:41",
+          "status": "present"
+        }
+      ],
+      "latitude": 6.4639377592987115,
+      "longitude": 7.530368999132067
+    },
+    {
+      "id": "sess_1772719434265",
+      "courseName": "Engineering and Society",
+      "courseCode": "CEE403",
+      "date": "2026-03-05",
+      "startTime": "15:03",
+      "expectedStudents": 10,
+      "attendanceDuration": 60,
+      "timeStart": "15:03",
+      "timeEnd": "16:03",
+      "sessionCode": "20469967",
+      "duration": 1,
+      "totalStudents": 10,
+      "presentStudents": 0,
+      "lateStudents": 0,
+      "absentStudents": 10,
+      "status": "ended",
+      "students": [],
+      "latitude": 6.463863231679486,
+      "longitude": 7.530425015647774
+    },
+    {
+      "id": "sess_1772719831615",
+      "courseName": "Engineering and Society",
+      "courseCode": "CEE403",
+      "date": "2026-03-05",
+      "startTime": "15:11",
+      "expectedStudents": 10,
+      "attendanceDuration": 60,
+      "timeStart": "15:11",
+      "timeEnd": "16:11",
+      "sessionCode": "68413354",
+      "duration": 1,
+      "totalStudents": 10,
+      "presentStudents": 1,
+      "lateStudents": 0,
+      "absentStudents": 9,
+      "status": "ended",
+      "students": [
+        {
+          "id": "1",
+          "name": "John Doe",
+          "matricNumber": "CEE123456",
+          "timeJoined": "15:15",
+          "status": "present"
+        }
+      ],
+      "latitude": 6.463863231679486,
+      "longitude": 7.530425015647774
+    },
+    {
+      "id": "sess_1773736900566",
+      "courseName": "Engineering and Society",
+      "courseCode": "CEE403",
+      "date": "2026-03-17",
+      "startTime": "09:40",
+      "expectedStudents": 10,
+      "attendanceDuration": 60,
+      "timeStart": "09:40",
+      "timeEnd": "10:40",
+      "sessionCode": "98710249",
+      "duration": 1,
+      "totalStudents": 10,
+      "presentStudents": 1,
+      "lateStudents": 0,
+      "absentStudents": 9,
+      "status": "ended",
+      "students": [
+        {
+          "id": "1",
+          "name": "John Doe",
+          "matricNumber": "CEE123456",
+          "timeJoined": "09:43",
+          "status": "present"
+        }
+      ],
+      "latitude": 6.4470175,
+      "longitude": 7.501015
+    },
+    {
+      "id": "sess_1783003696717",
+      "courseName": "Robotics",
+      "courseCode": "CSC344",
+      "date": "2026-07-02",
+      "startTime": "15:50",
+      "expectedStudents": 10,
+      "attendanceDuration": 60,
+      "timeStart": "15:50",
+      "timeEnd": "16:50",
+      "sessionCode": "21831570",
+      "duration": 1,
+      "totalStudents": 10,
+      "presentStudents": 1,
+      "lateStudents": 0,
+      "absentStudents": 9,
+      "status": "ended",
+      "students": [
+        {
+          "id": "1",
+          "name": "John Doe",
+          "matricNumber": "CEE123456",
+          "timeJoined": "15:53",
+          "status": "present"
+        }
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "sess_1783004445471",
+      "courseName": "programming language",
+      "courseCode": "csc414",
+      "date": "2026-07-02",
+      "startTime": "15:59",
+      "expectedStudents": 50,
+      "attendanceDuration": 40,
+      "timeStart": "15:59",
+      "timeEnd": "16:39",
+      "sessionCode": "43165604",
+      "duration": 0.6666666666666666,
+      "totalStudents": 50,
+      "presentStudents": 0,
+      "lateStudents": 0,
+      "absentStudents": 50,
+      "status": "ended",
+      "students": [],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "sess_1783004730181",
+      "courseName": "data analysis",
+      "courseCode": "csc301",
+      "date": "2026-07-02",
+      "startTime": "16:10",
+      "expectedStudents": 50,
+      "attendanceDuration": 30,
+      "timeStart": "16:10",
+      "timeEnd": "16:40",
+      "sessionCode": "87765816",
+      "duration": 0.5,
+      "totalStudents": 50,
+      "presentStudents": 3,
+      "lateStudents": 0,
+      "absentStudents": 47,
+      "status": "active",
+      "students": [
+        {
+          "id": "1",
+          "name": "John Doe",
+          "matricNumber": "CEE123456",
+          "timeJoined": "16:23",
+          "status": "present"
+        },
+        {
+          "id": "3",
+          "name": "Michael Brown",
+          "matricNumber": "CEE100201",
+          "timeJoined": "16:25",
+          "status": "present"
+        },
+        {
+          "id": "2",
+          "name": "Venita Ude",
+          "matricNumber": "GOUP23966",
+          "timeJoined": "16:27",
+          "status": "present"
+        }
+      ],
+      "latitude": null,
+      "longitude": null
+    }
+  ]
+}
